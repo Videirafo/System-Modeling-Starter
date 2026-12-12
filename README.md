@@ -109,6 +109,7 @@ Em sistema existente, não invente endpoints, entidades ou componentes para pree
 ## Conteúdo técnico
 
 - [Método](./docs/METHOD.md)
+- [Fluxo de engenharia](./docs/ENGINEERING_WORKFLOW.md)
 - [Seleção de diagramas](./docs/DIAGRAM_SELECTION.md)
 - [Rastreabilidade](./docs/TRACEABILITY.md)
 - [Caso de Uso](./templates/USE_CASE_TEMPLATE.md)
